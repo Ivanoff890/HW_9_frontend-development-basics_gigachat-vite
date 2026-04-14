@@ -6,9 +6,16 @@
 
 (https://splendorous-donut-b1fc01.netlify.app/)
 
+Локально чат работает с GigaChat API (подтверждено).
+
+На Netlify API не работает из-за CORS и требований к сертификатам GigaChat.
+
+Остальные требования выполнены.
+
 http://localhost:5173/
 
-## Стек
+
+ Стек
 
 - React 18
 - TypeScript
@@ -16,7 +23,7 @@ http://localhost:5173/
 - React Router v6
 - GigaChat API
 
-##команды
+## команды
  npm install  Устанавливает все зависимости (пакеты), которые нужны для работы проекта
 
  npm run dev     Запуск в режиме разработки (development)
