@@ -2,7 +2,10 @@
 
 ## Демо
 
-[https://ваш-проект.vercel.app](https://ваш-проект.vercel.app)
+[https://ваш-проект.vercel.app]
+
+(https://splendorous-donut-b1fc01.netlify.app/)
+
 http://localhost:5173/
 
 ## Стек
