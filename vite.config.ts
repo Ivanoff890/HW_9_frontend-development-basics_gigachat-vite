@@ -1,0 +1,28 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    proxy: {
+      '/api': {
+        target: 'https://gigachat.devices.sberbank.ru',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/api/, ''),
+        secure: false,
+        headers: {
+          'Accept': 'application/json',
+        }
+      },
+      '/auth': {
+        target: 'https://ngw.devices.sberbank.ru:9443',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/auth/, ''),
+        secure: false,
+        headers: {
+          'Accept': 'application/json',
+        }
+      }
+    }
+  }
+})
